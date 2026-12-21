@@ -1,6 +1,53 @@
 #!name=国内网站
 # Quantumult X | 国内网站 | DIRECT
 
+# Microsoft Authenticator、登录与设备注册（部分域名由其他微软服务共用）
+host-suffix, microsoftonline.com, direct
+host-suffix, microsoftonline-p.com, direct
+host-suffix, msftauth.net, direct
+host-suffix, msauth.net, direct
+host-suffix, msauthimages.net, direct
+host-suffix, msftauthimages.net, direct
+host-suffix, account.live.com, direct
+host-suffix, login.live.com, direct
+host-suffix, account.microsoft.com, direct
+host-suffix, auth.microsoft.com, direct
+host-suffix, phonefactor.net, direct
+host-suffix, msftidentity.com, direct
+host-suffix, msidentity.com, direct
+host-suffix, login.microsoft.com, direct
+host-suffix, login.windows.net, direct
+host-suffix, login.microsoftonline.us, direct
+host-suffix, login.partner.microsoftonline.cn, direct
+host-suffix, login.chinacloudapi.cn, direct
+host-suffix, sts.windows.net, direct
+host-suffix, enterpriseregistration.windows.net, direct
+host-suffix, accounts.accesscontrol.windows.net, direct
+host-suffix, account.activedirectory.windowsazure.com, direct
+host-suffix, autologon.microsoftazuread-sso.com, direct
+host-suffix, clientconfig.microsoftonline-p.net, direct
+host-suffix, hip.live.com, direct
+host-suffix, mysignins.microsoft.com, direct
+host-suffix, myaccount.microsoft.com, direct
+host-suffix, config.edge.skype.com, direct
+host-suffix, cable.auth.com, direct
+host-suffix, graph.microsoft.com, direct
+host-suffix, graph.windows.net, direct
+
+# 哔哩哔哩 · ddgksf2013/Filter · StreamingSE
+host, api.biliapi.com, direct
+host, api.biliapi.net, direct
+host, api.bilibili.com, direct
+host, app.biliapi.com, direct
+host, app.biliapi.net, direct
+host, app.bilibili.com, direct
+host, grpc.biliapi.net, direct
+host, m.bilibili.com, direct
+host, upos-hz-mirrorakam.akamaized.net, direct
+host, www.bilibili.com, direct
+host-keyword, cn-hk-eq-bcache-, direct
+host, apm-misaka.biliapi.net, direct
+
 # 微信、QQ、腾讯会议与游戏
 host-suffix, qq.com, direct
 host-suffix, qq.com.cn, direct

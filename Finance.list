@@ -40,6 +40,85 @@ host-suffix, hxb.com.cn, direct
 host-suffix, pingan.com.cn, direct
 host-suffix, pingan.com, direct
 
+# 内地银行与在内地经营的外资银行
+host-suffix, cbhb.com.cn, direct
+host-suffix, czbank.com, direct
+host-suffix, hfbank.com.cn, direct
+host-suffix, hsbc.com.cn, direct
+host-suffix, standardchartered.com.cn, direct
+host-suffix, hangseng.com.cn, direct
+host-suffix, hkbea.com.cn, direct
+host-suffix, ncbchina.cn, direct
+host-suffix, dbs.com.cn, direct
+
+# 内地城商行及其他区域银行
+host-suffix, bosc.cn, direct
+host-suffix, bankofshanghai.com, direct
+host-suffix, nbcb.com.cn, direct
+host-suffix, nbcb.cn, direct
+host-suffix, jsbchina.cn, direct
+host-suffix, njcb.com.cn, direct
+host-suffix, hzbank.com.cn, direct
+host-suffix, bank-of-tianjin.com, direct
+host-suffix, qdccb.com, direct
+host-suffix, dongguanbank.cn, direct
+host-suffix, wzbank.cn, direct
+host-suffix, bankofdl.com, direct
+host-suffix, hebbank.com, direct
+host-suffix, xacbank.com, direct
+host-suffix, bankofchangsha.com, direct
+host-suffix, bocd.com.cn, direct
+host-suffix, gzcb.com.cn, direct
+host-suffix, zybank.com.cn, direct
+host-suffix, suzhoubank.com, direct
+host-suffix, zzbank.cn, direct
+host-suffix, jlbank.com.cn, direct
+host-suffix, crbank.com.cn, direct
+host-suffix, lsbchina.com, direct
+host-suffix, xmbankonline.com, direct
+
+# 内地农商行
+host-suffix, bjrcb.com, direct
+host-suffix, shrcb.com, direct
+host-suffix, srcb.com, direct
+host-suffix, grcbank.com, direct
+host-suffix, cdrcb.com, direct
+host-suffix, cqrcb.com, direct
+host-suffix, drcbank.com, direct
+host-suffix, sdebank.com, direct
+host-suffix, jnbank.com.cn, direct
+
+# 香港银行与跨境银行服务
+host-suffix, hsbc.com.hk, direct
+host-suffix, hangseng.com, direct
+host-suffix, sc.com, direct
+host-suffix, standardchartered.com.hk, direct
+host-suffix, hkbea.com, direct
+host-suffix, hkbea-cyberbanking.com, direct
+host-suffix, cncbinternational.com, direct
+host-suffix, chiyubank.com, direct
+host-suffix, chbank.com, direct
+host-suffix, citibank.com.hk, direct
+host-suffix, cmbwinglungbank.com, direct
+host-suffix, dahsing.com, direct
+host-suffix, dbs.com.hk, direct
+host-suffix, fubonbank.com.hk, direct
+host-suffix, icbcasia.com, direct
+host-suffix, ncb.com.hk, direct
+host-suffix, shacombank.com.hk, direct
+host-suffix, ocbc.com.hk, direct
+host-suffix, ocbcwhhk.com, direct
+host-suffix, bankcomm.com.hk, direct
+
+# 香港数字银行
+host-suffix, airstarbank.com, direct
+host-suffix, fusionbank.com, direct
+host-suffix, livibank.com, direct
+host-suffix, mox.com, direct
+host-suffix, paob.com.hk, direct
+host-suffix, pingandb.com, direct
+host-suffix, welab.bank, direct
+
 # 香港银行、跨境支付
 host-suffix, bochk.com, direct
 host-suffix, za.group, direct
