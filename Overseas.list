@@ -1,0 +1,160 @@
+# Quantumult X | Overseas | PROXY
+
+# Schwab、thinkorswim 与海外行情
+host-suffix, schwab.com, proxy
+host-suffix, schwabcdn.com, proxy
+host-suffix, schwabassetmanagement.com, proxy
+host-suffix, schwab.co.uk, proxy
+host-suffix, schwab.com.hk, proxy
+host-suffix, thinkorswim.com, proxy
+host-suffix, tdameritrade.com, proxy
+host-suffix, tos.mx, proxy
+host-suffix, tradingview.com, proxy
+host-suffix, tradingview-widget.com, proxy
+
+# 交易平台
+host-suffix, binance.com, proxy
+host-suffix, binance.me, proxy
+host-suffix, binance.org, proxy
+host-suffix, binance.us, proxy
+host-suffix, binance.info, proxy
+host-suffix, binance.net, proxy
+host-suffix, binance.cloud, proxy
+host-suffix, bnbstatic.com, proxy
+host-suffix, bnappweb.com, proxy
+host-suffix, binancezh.com, proxy
+host-suffix, binanceapi.com, proxy
+host-suffix, bnbchain.org, proxy
+host-suffix, okx.com, proxy
+host-suffix, okx.com.hk, proxy
+host-suffix, okex.com, proxy
+host-suffix, okcoin.com, proxy
+host-suffix, oklink.com, proxy
+host-suffix, okxwallet.com, proxy
+host-suffix, okxapis.com, proxy
+host-suffix, okxstatic.com, proxy
+
+# AI 服务
+host-suffix, openai.com, proxy
+host-suffix, chatgpt.com, proxy
+host-suffix, oaistatic.com, proxy
+host-suffix, oaiusercontent.com, proxy
+host-suffix, chat.com, proxy
+host-suffix, anthropic.com, proxy
+host-suffix, claude.ai, proxy
+host-suffix, claude.com, proxy
+host-suffix, claudeusercontent.com, proxy
+host-suffix, claude.site, proxy
+host-suffix, grok.com, proxy
+host-suffix, x.ai, proxy
+host-suffix, grokusercontent.com, proxy
+host-suffix, gemini.google, proxy
+host-suffix, google.ai, proxy
+host-suffix, ai.google.dev, proxy
+host-suffix, deepmind.google, proxy
+
+# Google、Gmail、Voice、Gemini 与 YouTube
+host-suffix, google.com, proxy
+host-suffix, google.com.hk, proxy
+host-suffix, googleapis.com, proxy
+host-suffix, googleusercontent.com, proxy
+host-suffix, gstatic.com, proxy
+host-suffix, googlevideo.com, proxy
+host-suffix, youtube.com, proxy
+host-suffix, youtube-nocookie.com, proxy
+host-suffix, youtu.be, proxy
+host-suffix, ytimg.com, proxy
+host-suffix, ggpht.com, proxy
+host-suffix, gmail.com, proxy
+host-suffix, googlemail.com, proxy
+host-suffix, googleapis.cn, proxy
+host-suffix, blog.google, proxy
+host-suffix, googlezip.net, proxy
+host-suffix, googledrive.com, proxy
+host-suffix, google.co.jp, proxy
+host-suffix, google.co.uk, proxy
+host-suffix, g.co, proxy
+host-suffix, goo.gl, proxy
+host-suffix, withgoogle.com, proxy
+host-suffix, firebaseio.com, proxy
+host-suffix, firebaseapp.com, proxy
+
+# X 与 Telegram
+host-suffix, x.com, proxy
+host-suffix, twitter.com, proxy
+host-suffix, t.co, proxy
+host-suffix, twimg.com, proxy
+host-suffix, twitterinc.com, proxy
+host-suffix, twitterstat.us, proxy
+host-suffix, tweetdeck.com, proxy
+host-suffix, telegram.org, proxy
+host-suffix, telegram.me, proxy
+host-suffix, telegram.dog, proxy
+host-suffix, t.me, proxy
+host-suffix, telegra.ph, proxy
+host-suffix, telesco.pe, proxy
+host-suffix, tdesktop.com, proxy
+host-suffix, telegram-cdn.org, proxy
+
+# TikTok、Spotify
+host-suffix, tiktok.com, proxy
+host-suffix, tiktokv.com, proxy
+host-suffix, tiktokcdn.com, proxy
+host-suffix, tiktokcdn-us.com, proxy
+host-suffix, tiktokv.us, proxy
+host-suffix, tiktokrow-cdn.com, proxy
+host-suffix, musical.ly, proxy
+host-suffix, byteoversea.com, proxy
+host-suffix, ibytedtos.com, proxy
+host-suffix, ipstatp.com, proxy
+host-suffix, spotify.com, proxy
+host-suffix, spotifycdn.com, proxy
+host-suffix, scdn.co, proxy
+host-suffix, spotifycdn.net, proxy
+host-suffix, spotify.link, proxy
+
+# Microsoft 账号、Authenticator 与 GitHub
+host-suffix, microsoftonline.com, proxy
+host-suffix, microsoftonline-p.com, proxy
+host-suffix, msftauth.net, proxy
+host-suffix, msauth.net, proxy
+host-suffix, msauthimages.net, proxy
+host-suffix, msftauthimages.net, proxy
+host-suffix, account.live.com, proxy
+host-suffix, login.live.com, proxy
+host-suffix, account.microsoft.com, proxy
+host-suffix, github.com, proxy
+host-suffix, github.io, proxy
+host-suffix, githubusercontent.com, proxy
+host-suffix, githubassets.com, proxy
+
+# Google 服务精确匹配，避免旧版修正中的直连
+host, alt1-mtalk.google.com, proxy
+host, alt2-mtalk.google.com, proxy
+host, alt3-mtalk.google.com, proxy
+host, alt4-mtalk.google.com, proxy
+host, alt5-mtalk.google.com, proxy
+host, alt6-mtalk.google.com, proxy
+host, alt7-mtalk.google.com, proxy
+host, alt8-mtalk.google.com, proxy
+host, clientservices.googleapis.com, proxy
+host, dl.google.com, proxy
+host, dl.l.google.com, proxy
+host, mtalk.google.com, proxy
+host, update.googleapis.com, proxy
+
+# Telegram · https://core.telegram.org/resources/cidr.txt
+ip-cidr, 91.108.56.0/22, proxy
+ip-cidr, 91.108.4.0/22, proxy
+ip-cidr, 91.108.8.0/22, proxy
+ip-cidr, 91.108.16.0/22, proxy
+ip-cidr, 91.108.12.0/22, proxy
+ip-cidr, 149.154.160.0/20, proxy
+ip-cidr, 91.105.192.0/23, proxy
+ip-cidr, 91.108.20.0/22, proxy
+ip-cidr, 185.76.151.0/24, proxy
+ip6-cidr, 2001:b28:f23d::/48, proxy
+ip6-cidr, 2001:b28:f23f::/48, proxy
+ip6-cidr, 2001:67c:4e8::/48, proxy
+ip6-cidr, 2001:b28:f23c::/48, proxy
+ip6-cidr, 2a0a:f280::/32, proxy

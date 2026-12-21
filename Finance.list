@@ -1,0 +1,122 @@
+# Quantumult X | Finance | DIRECT
+
+# 银行与信用卡
+host-suffix, icbc.com.cn, direct
+host-suffix, abchina.com, direct
+host-suffix, abchina.com.cn, direct
+host-suffix, ccb.com, direct
+host-suffix, ccb.cn, direct
+host-suffix, ccb.com.cn, direct
+host-suffix, boc.cn, direct
+host-suffix, bankofchina.com, direct
+host-suffix, bocnet.com.cn, direct
+host-suffix, bankcomm.com, direct
+host-suffix, bankcomm.cn, direct
+host-suffix, 95559.com.cn, direct
+host-suffix, bankcomm.com.cn, direct
+host-suffix, psbc.com, direct
+host-suffix, cmbchina.com, direct
+host-suffix, cmbchina.com.cn, direct
+host-suffix, cmbimg.com, direct
+host-suffix, 8008205555.com, direct
+host-suffix, cmburl.cn, direct
+host-suffix, cib.com.cn, direct
+host-suffix, citicbank.com, direct
+host-suffix, ecitic.com, direct
+host-suffix, citicbank.cn, direct
+host-suffix, spdb.com.cn, direct
+host-suffix, spdbccc.com.cn, direct
+host-suffix, webank.com, direct
+host-suffix, mybank.cn, direct
+host-suffix, cmbc.com.cn, direct
+host-suffix, cebbank.com, direct
+host-suffix, cgbchina.com.cn, direct
+host-suffix, bankofbeijing.com.cn, direct
+host-suffix, hxb.com.cn, direct
+host-suffix, pingan.com.cn, direct
+host-suffix, pingan.com, direct
+
+# 香港银行、跨境支付
+host-suffix, bochk.com, direct
+host-suffix, za.group, direct
+host-suffix, antbank.hk, direct
+host-suffix, alipayhk.com, direct
+host-suffix, wise.com, direct
+host-suffix, transferwise.com, direct
+host-suffix, wiseassets.com, direct
+host-suffix, roogoo.com, direct
+host-suffix, roogoo.cloud, direct
+
+# 支付、数字人民币与理财
+host-suffix, alipay.com, direct
+host-suffix, alipay.com.cn, direct
+host-suffix, alipayobjects.com, direct
+host-suffix, alipayplus.com, direct
+host-suffix, alipaydns.com, direct
+host-suffix, antgroup.com, direct
+host-suffix, antfin.com, direct
+host-suffix, antfortune.com, direct
+host-suffix, antwealth.com, direct
+host-suffix, 95516.com, direct
+host-suffix, unionpay.com, direct
+host-suffix, unionpay.cn, direct
+host-suffix, unionpayintl.com, direct
+host-suffix, tenpay.com, direct
+host-suffix, wechatpay.com, direct
+host-suffix, jdjr.com, direct
+host-suffix, jr.jd.com, direct
+host-suffix, jdpay.com, direct
+host-suffix, pbcdci.cn, direct
+
+# 券商、行情与基金服务
+host-suffix, eastmoney.com, direct
+host-suffix, eastmoney.cn, direct
+host-suffix, dfcfw.com, direct
+host-suffix, 1234567.com.cn, direct
+host-suffix, 10jqka.com.cn, direct
+host-suffix, flush.com.cn, direct
+host-suffix, hexin.cn, direct
+host-suffix, iwencai.com, direct
+host-suffix, xueqiu.com, direct
+host-suffix, xueqiu.cn, direct
+host-suffix, xqimg.com, direct
+host-suffix, danjuanfunds.com, direct
+host-suffix, cls.cn, direct
+host-suffix, cailianpress.com, direct
+host-suffix, finance.sina.com.cn, direct
+host-suffix, finance.sina.cn, direct
+host-suffix, yangjibao.com, direct
+host-suffix, leadfund.com.cn, direct
+host-suffix, citics.com, direct
+host-suffix, htsec.com, direct
+host-suffix, gjzq.com.cn, direct
+host-suffix, gtja.com, direct
+host-suffix, gf.com.cn, direct
+host-suffix, china-invs.cn, direct
+host-suffix, newone.com.cn, direct
+host-suffix, cmschina.com, direct
+host-suffix, chinastock.com.cn, direct
+host-suffix, htsc.com.cn, direct
+host-suffix, chinalin.com, direct
+
+# 公募基金
+host-suffix, cifm.com, direct
+host-suffix, 51fund.com, direct
+host-suffix, bosera.com, direct
+host-suffix, nffund.com, direct
+host-suffix, gffunds.com.cn, direct
+host-suffix, gffunds.com, direct
+host-suffix, igwfmc.com, direct
+host-suffix, invescogreatwall.com, direct
+host-suffix, efunds.com.cn, direct
+host-suffix, cmfchina.com, direct
+host-suffix, huaan.com.cn, direct
+host-suffix, thfund.com.cn, direct
+host-suffix, chinaamc.com, direct
+host-suffix, jsfund.cn, direct
+host-suffix, gtfund.com, direct
+host-suffix, wjasset.com, direct
+host-suffix, 99fund.com, direct
+host-suffix, dcfund.com.cn, direct
+host-suffix, byfunds.com, direct
+host-suffix, huatai-pb.com, direct

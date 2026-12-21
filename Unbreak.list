@@ -1,0 +1,10 @@
+# Quantumult X | Unbreak | DIRECT
+# Bilibili / 腾讯视频 / 微信 DNS · 参考 ddgksf2013/Filter
+host-suffix, bilivideo.cn, direct
+host-suffix, bilivideo.com, direct
+host, fairplay.l.qq.com, direct
+host, livew.l.qq.com, direct
+host, vd.l.qq.com, direct
+host, vi.l.qq.com, direct
+host-suffix, dns.weixin.qq.com.cn, direct
+host-suffix, dns.weixin.qq.com, direct
