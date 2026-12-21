@@ -1,4 +1,5 @@
-# Quantumult X | Unbreak | DIRECT
+#!name=规则修正
+# Quantumult X | 规则修正 | DIRECT
 # Bilibili / 腾讯视频 / 微信 DNS · 参考 ddgksf2013/Filter
 host-suffix, bilivideo.cn, direct
 host-suffix, bilivideo.com, direct

@@ -1,9 +1,11 @@
-# Quantumult X | Finance | DIRECT
+#!name=金融直连
+# Quantumult X | 金融直连 | DIRECT
 
 # 银行与信用卡
 host-suffix, icbc.com.cn, direct
 host-suffix, abchina.com, direct
 host-suffix, abchina.com.cn, direct
+host-suffix, 95599.cn, direct
 host-suffix, ccb.com, direct
 host-suffix, ccb.cn, direct
 host-suffix, ccb.com.cn, direct
@@ -15,7 +17,9 @@ host-suffix, bankcomm.cn, direct
 host-suffix, 95559.com.cn, direct
 host-suffix, bankcomm.com.cn, direct
 host-suffix, psbc.com, direct
+host-suffix, psbc.cn, direct
 host-suffix, cmbchina.com, direct
+host-suffix, cmbchina.cn, direct
 host-suffix, cmbchina.com.cn, direct
 host-suffix, cmbimg.com, direct
 host-suffix, 8008205555.com, direct
@@ -41,6 +45,7 @@ host-suffix, bochk.com, direct
 host-suffix, za.group, direct
 host-suffix, antbank.hk, direct
 host-suffix, alipayhk.com, direct
+host-suffix, alipay.hk, direct
 host-suffix, wise.com, direct
 host-suffix, transferwise.com, direct
 host-suffix, wiseassets.com, direct
@@ -63,6 +68,10 @@ host-suffix, unionpay.cn, direct
 host-suffix, unionpayintl.com, direct
 host-suffix, tenpay.com, direct
 host-suffix, wechatpay.com, direct
+host-suffix, wechatpay.cn, direct
+host-suffix, pay.weixin.qq.com, direct
+host-suffix, payapp.weixin.qq.com, direct
+host-suffix, wxpay.iot-tencent.com, direct
 host-suffix, jdjr.com, direct
 host-suffix, jr.jd.com, direct
 host-suffix, jdpay.com, direct
@@ -87,6 +96,9 @@ host-suffix, finance.sina.com.cn, direct
 host-suffix, finance.sina.cn, direct
 host-suffix, yangjibao.com, direct
 host-suffix, leadfund.com.cn, direct
+host-suffix, jiucaishuo.com, direct
+host-suffix, funddb.cn, direct
+host-suffix, ifunds.cn, direct
 host-suffix, citics.com, direct
 host-suffix, htsec.com, direct
 host-suffix, gjzq.com.cn, direct

@@ -1,4 +1,5 @@
-# Quantumult X | China | DIRECT
+#!name=国内网站
+# Quantumult X | 国内网站 | DIRECT
 
 # 微信、QQ、腾讯会议与游戏
 host-suffix, qq.com, direct
@@ -160,7 +161,7 @@ host-suffix, chinatelecom.com.cn, direct
 host-suffix, 21cn.com, direct
 host-suffix, chinatax.gov.cn, direct
 
-# 微信补充主机 · 域名参考 blackmatrix7/ios_rule_script，支付归 Finance
+# 微信补充主机 · 域名参考 blackmatrix7/ios_rule_script，支付归金融直连
 host, apd-pcdnwxlogin.teg.tencent-cloud.net, direct
 host, slife.xy-asia.com, direct
 
