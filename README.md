@@ -1,6 +1,6 @@
 # Quantumult X 分流订阅
 
-四个 URL 保持不变。「海外网站」已改名为「全球加速」，仍使用 `Overseas.list`。在「设置 → 分流 → 引用资源」中编辑现有条目，选择策略并更新。四份文件都是 QX 原生格式，无需资源解析器。
+四个分流 URL 保持不变。「海外网站」已改名为「全球加速」，仍使用 `Overseas.list`。在「设置 → 分流 → 引用资源」中编辑现有条目，选择策略并更新。四份文件都是 QX 原生格式，无需资源解析器。
 
 | 资源名称 | 策略 | 用途 |
 | --- | --- | --- |
@@ -52,6 +52,18 @@ https://raw.githubusercontent.com/shan-jianqing/qx-rules/main/Overseas.list
 - `snssdk.com` 为抖音等应用共用，保留直连。`apm-misaka.biliapi.net` 随国内哔哩哔哩直连，`biliintl.com` 走代理。
 - 合并上游后，部分 Apple 服务、第三方登录、共享网络和媒体资源也在代理范围内。AS20473 涵盖多个服务。仅在 User-Agent 可见时才能匹配相应规则。不同策略组的强制策略和更具体的规则可能改变出口。
 - 分流依据网络请求，不能保证一个应用的所有连接走同一个出口。DIRECT 不会关闭 iOS 的 VPN 或 MitM。不要为金融应用添加解密规则。需要关闭 VPN 的场合请先断开 QX。
+
+## 可选重写 · 养基宝去广告
+
+[查看规则](YangJiBaoAds.conf) · 在「设置 → 重写 → 引用资源」点右上角的链条加号，粘贴下方地址。关闭资源解析器，保存并勾选。此文件独立于四个分流订阅。
+
+```text
+https://raw.githubusercontent.com/shan-jianqing/qx-rules/main/YangJiBaoAds.conf
+```
+
+- 开启重写。HTTPS 请求还需要已配置且信任的 MitM。不要额外添加养基宝、银行或支付服务的主机名。没有配置 MitM 时，可先只用现有的分流去广告。
+- 根据[养基宝隐私政策](https://page.yangjibao.com/policy.html)列出的广告 SDK 和[社区记录](https://github.com/May-3/adblock-rules)筛选第三方广告域名，部分路径参考 [ultra+](https://yfamilys.com/rewrite/adultraplus.conf)。不加载外部脚本，不修改账户或持仓数据。
+- 仅离线测试了 URL 匹配。完全退出养基宝后重新打开，在「网络活动」中检查广告请求和正常功能。已缓存或自有服务器返回的广告、开屏倒计时可能仍会出现。其他使用相同广告平台的应用也可能受影响，例如无法播放激励视频。如有异常，取消勾选此重写再测试。
 
 ## 维护与来源
 
