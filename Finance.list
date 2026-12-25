@@ -120,6 +120,7 @@ host-suffix, pingandb.com, direct
 host-suffix, welab.bank, direct
 
 # 香港银行、跨境支付
+# 中银香港及 BoC Pay+
 host-suffix, bochk.com, direct
 host-suffix, za.group, direct
 host-suffix, antbank.hk, direct
@@ -141,7 +142,9 @@ host-suffix, antgroup.com, direct
 host-suffix, antfin.com, direct
 host-suffix, antfortune.com, direct
 host-suffix, antwealth.com, direct
+# 中国银联、云闪付及你好！中国（Nihao China）
 host-suffix, 95516.com, direct
+host-suffix, cup.com.cn, direct
 host-suffix, unionpay.com, direct
 host-suffix, unionpay.cn, direct
 host-suffix, unionpayintl.com, direct
